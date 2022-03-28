@@ -2,13 +2,13 @@ My first step was to come up with a style that was far apart from Quake's and ot
 
 Some questions relating to my design theme and focus:
 
-Where is this place in the world? - Anywhere with easily available tech!
-What happened here recently? - Mistreatment going awry.
-What is about to happen? - All hell will break loose.
-What here is powerful or valuable? - Strength in respect and taking down those who abuse their authority will grant you valuable rewards.
-Who’s really in control here? - A higher power, taking everything and everyone they can use for their own good.
-What here is not what it appears to be? - The nice displays and cheery sites to behold in the beginning.
-What rooms do this area normally contain? - Computers and desks
-Where is the toilet? - In the bathroom.
-How do people interact with this location before the player arrives?
-How does it connect to other spaces? - As a laboratory/workplace, it will connect to other spaces through hallways and floors.
+* Where is this place in the world? - Anywhere with easily available tech!
+* What happened here recently? - Mistreatment going awry.
+* What is about to happen? - All hell will break loose.
+* What here is powerful or valuable? - Strength in respect and taking down those who abuse their authority will grant you valuable rewards.
+* Who’s really in control here? - A higher power, taking everything and everyone they can use for their own good.
+* What here is not what it appears to be? - The nice displays and cheery sites to behold in the beginning.
+* What rooms do this area normally contain? - Computers and desks
+* Where is the toilet? - In the bathroom.
+* How do people interact with this location before the player arrives?
+* How does it connect to other spaces? - As a laboratory/workplace, it will connect to other spaces through hallways and floors.
