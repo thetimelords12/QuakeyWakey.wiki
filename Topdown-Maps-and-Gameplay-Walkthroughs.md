@@ -24,9 +24,9 @@ This map layout, created on April 12th, 2022, is presented here:
 # Computer Room
 ![alt text](https://resources-for-twinery.yolasite.com/ws/resized-images/0dc4367a80e34da199262234a89041ce/2022-04-12-3.webp "ik2k")
 ### Walkthrough
-1.The player walks in from the lab entrance.
-2.A lonely zombie greets the player, alongside an exploding barrel. This area acts as a soft tutorial on how to deal with zombies.
-3.Further down, more zombies spread around the computers slowly walk towards the player.
-4.A grunt can be seen after the second encounter with zombies, who has been controlling and forced these zombies into the state they are in now. After the encounter, the pressure pad in front of the door that leads to the exit can be spotted.
-5.After stepping onto the pressure pad, through the wall to the left of it appears three zombies, defeating them and searching the area around them players can find armor.
-6.After dealing with the zombies, the player can now exit to the testing chamber.
+1. The player walks in from the lab entrance.
+2. A lonely zombie greets the player, alongside an exploding barrel. This area acts as a soft tutorial on how to deal with zombies.
+3. Further down, more zombies spread around the computers slowly walk towards the player.
+4. A grunt can be seen after the second encounter with zombies, who has been controlling and forced these zombies into the state they are in now. After the encounter, the pressure pad in front of the door that leads to the exit can be spotted.
+5. After stepping onto the pressure pad, through the wall to the left of it appears three zombies, defeating them and searching the area around them players can find armor.
+6. After dealing with the zombies, the player can now exit to the testing chamber.
