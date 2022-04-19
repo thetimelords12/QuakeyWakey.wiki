@@ -1,4 +1,4 @@
-Minimum path width - 64 Quake units 
+Minimum path width - 64 Quake units  
 Half cover height - 32 units in height and 96 units in width. 
 Full cover height - 64 units in height and 96 units in width. 
 Easy jump height - 20 Quake units 
