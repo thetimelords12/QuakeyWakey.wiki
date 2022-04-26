@@ -5,7 +5,7 @@
 5. How tall is a standard jump up? - 20 Quake Units
 6. How far is a standard jump forward (should feel natural and easy) - 96 Quake Units
 7. How far is a difficult jump forward (used sparingly or never) - 144 Quake Units
-8. How tall is your stair step height? - 
+8. How tall is your stair step height? - 16 Quake Units tall
 9. How steep of a walkable ramp do you want to use? -
 10. How tall are ceilings in a basic hallway / room? - 144 Quake Units tall
 11. How tall are ceilings in a confined hallway / small room? - 112 Quake Units tall
