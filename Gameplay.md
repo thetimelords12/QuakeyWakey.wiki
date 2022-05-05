@@ -1,2 +1,2 @@
-I added onto my previous greybox with a multitude of improvements in combat scenarios and pacing of the level, and plan on adding even more for my final push! 
+I added onto my previous greybox with a multitude of improvements in combat scenarios and pacing of the level, and plan on adding even more for my final push! A challenge I had to overcome was adding more features with triggers to not only add obstacles, but push the player forward in the path I design! I was able to add monster jumps for enemies within the basement and able to fix an issue where the wall would not be there to block the enemies prior to the trigger being pulled.
 [Quake Single Player Gameplay Walkthrough!](https://youtu.be/Wqok8BBr5AI)
